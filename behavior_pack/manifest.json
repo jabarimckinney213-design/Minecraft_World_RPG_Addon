@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "RPG Class Subclass Addon",
+    "description": "Behavior logic for classes, morphs, spells, and systems.",
+    "uuid": "ffe22572-7877-47e0-9a2b-bede68538e5b",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2323e59c-b0e7-4f33-b559-9a49d51cb566",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "d72a1716-2e70-4a4b-86d9-395ed265aa69",
+      "version": [1, 0, 0]
+    }
+  ]
+}
+

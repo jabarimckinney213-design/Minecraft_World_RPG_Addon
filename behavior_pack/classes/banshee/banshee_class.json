@@ -1,0 +1,32 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "class": {
+    "id": 3,
+    "name": "Banshee",
+    "tag": "banshee",
+    "class_primary_score": 3,
+    "xp_class_primary_value": 1
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json",
+    "fx": "behavior_pack/systems/fx_system.json",
+    "morph": "behavior_pack/systems/morph_system.json",
+    "phasing": "behavior_pack/systems/phasing_system.json"
+  },
+  "scoreboards": [
+    "phase_state",
+    "morph_state",
+    "cd_ability1",
+    "cd_ability2"
+  ],
+  "functions": {
+    "passives": "functions/classes/banshee/passives.mcfunction",
+    "abilities": "functions/classes/banshee/abilities.mcfunction"
+  },
+  "design": {
+    "strengths": ["Phase shift", "Ghost morph", "Control abilities"],
+    "weaknesses": ["Lower direct damage than vampire or werewolf"]
+  }
+}

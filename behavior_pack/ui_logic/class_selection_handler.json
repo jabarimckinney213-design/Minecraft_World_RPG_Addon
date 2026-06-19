@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "handler": "class_selection",
+  "input_scoreboard": "ui_class_choice",
+  "values": {
+    "1": "Vampire",
+    "2": "Werewolf",
+    "3": "Banshee",
+    "4": "Human"
+  },
+  "actions": [
+    "Copy ui_class_choice into class_request.",
+    "Call functions/classes/class_selection.mcfunction.",
+    "Reset ui_class_choice.",
+    "Set ui_primary_class_dirty for UI refresh."
+  ],
+  "function": "functions/ui_logic/class_selection_handler.mcfunction"
+}

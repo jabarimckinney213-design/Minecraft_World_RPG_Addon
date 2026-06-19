@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 3,
+    "name": "Mermaid",
+    "flag": "perk_mermaid",
+    "xp_cost": "tier_2"
+  },
+  "scoreboards": [
+    "perk_mermaid"
+  ],
+  "effects": [
+    "water_breathing",
+    "speed in water",
+    "night_vision in water"
+  ],
+  "function": "functions/global_perks/mermaid.mcfunction"
+}

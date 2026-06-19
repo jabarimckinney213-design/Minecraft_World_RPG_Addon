@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "class": "human",
+  "activation_scoreboard": "ability_request",
+  "abilities": {
+    "1": {
+      "name": "Adrenal Boost",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 120,
+      "effect": "Temporary speed boost."
+    },
+    "2": {
+      "name": "Focus",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 160,
+      "effect": "Temporary strength as a vanilla-safe crit chance stand-in."
+    }
+  },
+  "function": "functions/classes/human/abilities.mcfunction"
+}

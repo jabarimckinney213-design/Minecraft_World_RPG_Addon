@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "class_selection",
+  "activation_scoreboard": "class_request",
+  "values": {
+    "1": "vampire",
+    "2": "werewolf",
+    "3": "banshee",
+    "4": "human"
+  },
+  "class_tags": ["vampire", "werewolf", "banshee", "human"],
+  "selection_rules": {
+    "tag": "Remove all class tags, then add the selected class tag.",
+    "xp_class_primary": "Set to 1 on selection.",
+    "class_primary": "Set to the selected class id.",
+    "morph_state": "Reset to 0 and remove nearby fake morph model.",
+    "plasma": "Vampire starts at plasma/plasma_max 100; other classes reset plasma to 0.",
+    "moon": "Werewolf mirrors the shared moon phase; other classes keep no werewolf morph state.",
+    "phase": "Banshee starts with phase_state 0 and phase_timer 0.",
+    "ui": "Set ui_primary_class_dirty and call functions/ui_logic/update_primary_class.mcfunction."
+  },
+  "function": "functions/classes/class_selection.mcfunction"
+}

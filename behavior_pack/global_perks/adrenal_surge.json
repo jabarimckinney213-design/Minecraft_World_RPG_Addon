@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 2,
+    "name": "Adrenal Surge",
+    "flag": "perk_adrenalsurge",
+    "cooldown": "cd_adrenalsurge",
+    "xp_cost": "tier_2"
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json"
+  },
+  "scoreboards": [
+    "perk_adrenalsurge",
+    "cd_adrenalsurge",
+    "perk_low_health30"
+  ],
+  "implementation": {
+    "trigger": "Set perk_low_health30 to 1 from a damage or health hook when the player drops below 30 percent health.",
+    "effect": "Applies speed, strength, and resistance only when cd_adrenalsurge is ready."
+  },
+  "functions": {
+    "apply": "functions/global_perks/adrenal_surge.mcfunction",
+    "selection": "functions/global_perks/perk_selection.mcfunction"
+  }
+}

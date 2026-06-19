@@ -1,0 +1,96 @@
+{
+  "namespace": "rpg_class_selection",
+  "class_selection_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "panel": {
+          "type": "panel",
+          "size": ["100%", "100%"],
+          "controls": [
+            {
+              "content": {
+                "type": "stack_panel",
+                "orientation": "vertical",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "size": [280, "default"],
+                "focus_enabled": true,
+                "focus_wrap_enabled": true,
+                "controls": [
+                  {
+                    "title": {
+                      "type": "label",
+                      "text": "Primary Class",
+                      "color": [1, 1, 1],
+                      "font_size": "large",
+                      "text_alignment": "center",
+                      "size": ["100%", 24]
+                    }
+                  },
+                  {
+                    "vampire@rpg_class_selection.choice_button": {
+                      "$button_text": "Vampire",
+                      "$button_id": "button.rpg.class.vampire"
+                    }
+                  },
+                  {
+                    "werewolf@rpg_class_selection.choice_button": {
+                      "$button_text": "Werewolf",
+                      "$button_id": "button.rpg.class.werewolf"
+                    }
+                  },
+                  {
+                    "banshee@rpg_class_selection.choice_button": {
+                      "$button_text": "Banshee",
+                      "$button_id": "button.rpg.class.banshee"
+                    }
+                  },
+                  {
+                    "human@rpg_class_selection.choice_button": {
+                      "$button_text": "Human",
+                      "$button_id": "button.rpg.class.human"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "choice_button": {
+    "type": "button",
+    "size": ["100%", 32],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.back",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}

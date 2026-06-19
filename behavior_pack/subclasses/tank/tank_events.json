@@ -1,0 +1,14 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "tank",
+  "events": {
+    "on_selected": {
+      "tag_added": "tank",
+      "xp_class_sub": 1
+    },
+    "taunt_aura": {
+      "function": "functions/subclasses/tank/passives.mcfunction",
+      "description": "Uses a small radius and one-second pulse to avoid tick overload."
+    }
+  }
+}

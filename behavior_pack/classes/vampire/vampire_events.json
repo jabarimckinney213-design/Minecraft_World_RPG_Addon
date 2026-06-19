@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "class": "vampire",
+  "events": {
+    "on_selected": {
+      "tag_added": "vampire",
+      "class_primary": 1,
+      "plasma": 100,
+      "plasma_max": 100,
+      "morph_state": 0
+    },
+    "feeding": {
+      "activation_scoreboard": "ability_request",
+      "activation_value": 5,
+      "function": "functions/classes/vampire/feed.mcfunction"
+    },
+    "bat_morph": {
+      "morph_state": 1,
+      "system": "behavior_pack/systems/morph_system.json"
+    }
+  }
+}

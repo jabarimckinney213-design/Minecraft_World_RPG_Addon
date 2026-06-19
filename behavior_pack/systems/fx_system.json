@@ -1,0 +1,50 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "fx",
+  "scoreboards": {
+    "fx_color": "Current player-selected FX color."
+  },
+  "support_scoreboards": {
+    "fx_request_color": "Pending color value before calling fx/set_fx_color."
+  },
+  "values": {
+    "1": "Red",
+    "2": "Blue",
+    "3": "Green",
+    "4": "White",
+    "5": "Purple",
+    "6": "Yellow"
+  },
+  "particle_identifiers": {
+    "1": "minecraft_world_rpg_addon:fx_color_red",
+    "2": "minecraft_world_rpg_addon:fx_color_blue",
+    "3": "minecraft_world_rpg_addon:fx_color_green",
+    "4": "minecraft_world_rpg_addon:fx_color_white",
+    "5": "minecraft_world_rpg_addon:fx_color_purple",
+    "6": "minecraft_world_rpg_addon:fx_color_yellow"
+  },
+  "generic_particles": {
+    "spell_burst": "minecraft_world_rpg_addon:fx_spell_burst",
+    "spell_trail": "minecraft_world_rpg_addon:fx_spell_trail",
+    "impact_small": "minecraft_world_rpg_addon:fx_impact_small",
+    "impact_medium": "minecraft_world_rpg_addon:fx_impact_medium",
+    "morph_start": "minecraft_world_rpg_addon:fx_morph_start",
+    "morph_end": "minecraft_world_rpg_addon:fx_morph_end"
+  },
+  "functions": {
+    "set_fx_color": "functions/fx/set_fx_color.mcfunction",
+    "get_fx_color": "functions/fx/get_fx_color.mcfunction",
+    "spawn_current_color": "functions/fx/spawn_current_color.mcfunction",
+    "spawn_spell_burst": "functions/fx/spawn_spell_burst.mcfunction",
+    "spawn_spell_trail": "functions/fx/spawn_spell_trail.mcfunction",
+    "spawn_impact_small": "functions/fx/spawn_impact_small.mcfunction",
+    "spawn_impact_medium": "functions/fx/spawn_impact_medium.mcfunction",
+    "spawn_morph_start": "functions/fx/spawn_morph_start.mcfunction",
+    "spawn_morph_end": "functions/fx/spawn_morph_end.mcfunction"
+  },
+  "performance": {
+    "tick_policy": "No FX function runs every tick by itself. Helpers are called only from ability, spell, morph, weapon, or UI-triggered logic.",
+    "particle_policy": "Core color particles use 3 particles for less than half a second; generic particles use instant bursts only."
+  }
+}

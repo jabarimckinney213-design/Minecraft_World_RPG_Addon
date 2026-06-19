@@ -1,0 +1,82 @@
+{
+  "namespace": "rpg_xp_upgrade",
+  "xp_upgrade_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [300, "default"],
+          "focus_enabled": true,
+          "focus_wrap_enabled": true,
+          "controls": [
+            {
+              "title": {
+                "type": "label",
+                "text": "XP Upgrades",
+                "color": [1, 1, 1],
+                "font_size": "large",
+                "text_alignment": "center",
+                "size": ["100%", 24]
+              }
+            },
+            {
+              "tier1@rpg_xp_upgrade.choice_button": {
+                "$button_text": "Tier 1 Upgrade - 5 XP",
+                "$button_id": "button.rpg.xp.tier1"
+              }
+            },
+            {
+              "tier2@rpg_xp_upgrade.choice_button": {
+                "$button_text": "Tier 2 Upgrade - 10 XP",
+                "$button_id": "button.rpg.xp.tier2"
+              }
+            },
+            {
+              "tier3@rpg_xp_upgrade.choice_button": {
+                "$button_text": "Tier 3 Unlock - 30 XP",
+                "$button_id": "button.rpg.xp.tier3"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "choice_button": {
+    "type": "button",
+    "size": ["100%", 32],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.back",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}

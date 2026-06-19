@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "full_moon",
+  "scoreboards": {
+    "moon_phase": "Per-player moon phase mirror. 0 is full moon, 1-7 are normal phases."
+  },
+  "support_scoreholders": {
+    "rpg_day_tick": "Tick counter inside the moon_phase objective.",
+    "rpg_day_count": "Eight-day moon cycle counter inside the moon_phase objective.",
+    "rpg_night_state": "1 during the approximated night window, 0 otherwise."
+  },
+  "functions": {
+    "update_moon_phase": "functions/moon/update_moon_phase.mcfunction",
+    "apply_full_moon_buffs": "functions/moon/apply_full_moon_buffs.mcfunction",
+    "apply_normal_moon_state": "functions/moon/apply_normal_moon_state.mcfunction"
+  },
+  "rules": {
+    "full_moon": "Werewolf players are moved into big werewolf morph state and receive strength and resistance at night during phase 0.",
+    "normal_night": "Werewolf players use small werewolf morph state during normal nights."
+  }
+}

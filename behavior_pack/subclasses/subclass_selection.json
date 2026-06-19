@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "subclass_selection",
+  "activation_scoreboard": "subclass_request",
+  "values": {
+    "1": "warrior",
+    "2": "witch",
+    "3": "tank",
+    "4": "ninja",
+    "5": "archer"
+  },
+  "subclass_tags": ["warrior", "witch", "tank", "ninja", "archer"],
+  "selection_rules": {
+    "tag": "Remove all subclass tags, then add the selected subclass tag.",
+    "xp_class_sub": "Set to 1 on selection.",
+    "subclass_current": "Set to the selected subclass id.",
+    "cooldowns": "Reset cd_ability1, cd_ability2, cd_spell, and cd_morph for the selected player.",
+    "xp": "Run xp/check_xp_requirements so UI and future unlock logic can read xp_system flags.",
+    "ui": "Set ui_subclass_dirty and call functions/ui_logic/update_subclass.mcfunction."
+  },
+  "function": "functions/subclasses/subclass_selection.mcfunction"
+}

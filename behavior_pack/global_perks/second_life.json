@@ -1,0 +1,30 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 1,
+    "name": "Second Life",
+    "flag": "perk_secondlife",
+    "cooldown": "cd_secondlife",
+    "xp_cost": "tier_3_unlock"
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json"
+  },
+  "scoreboards": [
+    "perk_secondlife",
+    "cd_secondlife",
+    "perk_secondlife_trigger",
+    "perk_secondlife_used"
+  ],
+  "implementation": {
+    "trigger": "Set perk_secondlife_trigger to 1 from a damage or health hook when lethal damage is detected.",
+    "effect": "Restores health, applies brief protection, sets cd_secondlife, and marks perk_secondlife_used.",
+    "reset": "Set perk_secondlife_used and cd_secondlife back to 0 to re-arm this one-time perk."
+  },
+  "functions": {
+    "apply": "functions/global_perks/second_life.mcfunction",
+    "selection": "functions/global_perks/perk_selection.mcfunction"
+  }
+}

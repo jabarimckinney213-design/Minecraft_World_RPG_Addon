@@ -1,0 +1,100 @@
+{
+  "namespace": "rpg_fx_color",
+  "fx_color_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [260, "default"],
+          "focus_enabled": true,
+          "focus_wrap_enabled": true,
+          "controls": [
+            {
+              "title": {
+                "type": "label",
+                "text": "FX Color",
+                "color": [1, 1, 1],
+                "font_size": "large",
+                "text_alignment": "center",
+                "size": ["100%", 24]
+              }
+            },
+            {
+              "red@rpg_fx_color.choice_button": {
+                "$button_text": "Red",
+                "$button_id": "button.rpg.fx.red"
+              }
+            },
+            {
+              "blue@rpg_fx_color.choice_button": {
+                "$button_text": "Blue",
+                "$button_id": "button.rpg.fx.blue"
+              }
+            },
+            {
+              "green@rpg_fx_color.choice_button": {
+                "$button_text": "Green",
+                "$button_id": "button.rpg.fx.green"
+              }
+            },
+            {
+              "white@rpg_fx_color.choice_button": {
+                "$button_text": "White",
+                "$button_id": "button.rpg.fx.white"
+              }
+            },
+            {
+              "purple@rpg_fx_color.choice_button": {
+                "$button_text": "Purple",
+                "$button_id": "button.rpg.fx.purple"
+              }
+            },
+            {
+              "yellow@rpg_fx_color.choice_button": {
+                "$button_text": "Yellow",
+                "$button_id": "button.rpg.fx.yellow"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "choice_button": {
+    "type": "button",
+    "size": ["100%", 30],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.back",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}

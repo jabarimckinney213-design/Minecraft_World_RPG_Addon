@@ -1,0 +1,25 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "cooldowns",
+  "scoreboards": {
+    "cd_ability1": "Primary ability cooldown in ticks.",
+    "cd_ability2": "Secondary ability cooldown in ticks.",
+    "cd_spell": "Spell cooldown in ticks.",
+    "cd_morph": "Morph cooldown in ticks."
+  },
+  "support_scoreboards": {
+    "cd_request_slot": "Slot requested before cooldowns/start_cooldown. Values: 1 ability1, 2 ability2, 3 spell, 4 morph.",
+    "cd_request_time": "Cooldown length in ticks requested before cooldowns/start_cooldown.",
+    "cd_ready": "1 when the last requested cooldown was allowed, 0 when blocked."
+  },
+  "functions": {
+    "start_cooldown": "functions/cooldowns/start_cooldown.mcfunction",
+    "reduce_cooldowns": "functions/cooldowns/reduce_cooldowns.mcfunction",
+    "reset_cooldowns": "functions/cooldowns/reset_cooldowns.mcfunction"
+  },
+  "rules": {
+    "activation_gate": "Abilities should only activate when their matching cooldown objective is 0 or lower.",
+    "heartbeat": "functions/tick.mcfunction calls cooldowns/reduce_cooldowns once per game tick."
+  }
+}

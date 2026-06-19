@@ -1,0 +1,59 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:ranger_bow",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.bow"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.minecraft_world_rpg_addon.ranger_bow"
+      },
+      "minecraft:icon": "ranger_bow",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:use_animation": "bow",
+      "minecraft:use_modifiers": {
+        "use_duration": 72000,
+        "movement_modifier": 0.35
+      },
+      "minecraft:shooter": {
+        "ammunition": [
+          {
+            "item": "minecraft:arrow",
+            "search_inventory": true,
+            "use_in_creative": true
+          }
+        ],
+        "max_draw_duration": 1.3,
+        "scale_power_by_draw_duration": true
+      },
+      "minecraft:durability": {
+        "max_durability": 640,
+        "damage_chance": {
+          "min": 100,
+          "max": 100
+        }
+      },
+      "minecraft:cooldown": {
+        "category": "rpg_ranger_bow",
+        "duration": 0.8
+      },
+      "minecraft:interact_button": "Power Shot",
+      "minecraft:rarity": "rare",
+      "minecraft:tags": {
+        "tags": [
+          "minecraft_world_rpg_addon:weapon",
+          "minecraft_world_rpg_addon:archer_weapon",
+          "minecraft_world_rpg_addon:uses_cd_ability1",
+          "minecraft_world_rpg_addon:uses_fx_color",
+          "minecraft_world_rpg_addon:item_attack_request_3",
+          "minecraft_world_rpg_addon:item_use_request_3"
+        ]
+      }
+    }
+  }
+}

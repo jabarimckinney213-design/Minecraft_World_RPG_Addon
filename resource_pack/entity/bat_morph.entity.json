@@ -1,0 +1,26 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:bat_morph",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entities/bat_black"
+      },
+      "geometry": {
+        "default": "geometry.minecraft_world_rpg_addon.bat_morph"
+      },
+      "animations": {
+        "idle": "animation.minecraft_world_rpg_addon.bat_idle",
+        "fly": "animation.minecraft_world_rpg_addon.bat_fly",
+        "controller": "controller.animation.minecraft_world_rpg_addon.bat_morph"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

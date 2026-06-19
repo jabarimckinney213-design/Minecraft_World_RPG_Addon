@@ -1,0 +1,125 @@
+{
+  "namespace": "rpg_book_main",
+  "book_main_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "root_panel": {
+          "type": "panel",
+          "size": ["100%", "100%"],
+          "controls": [
+            {
+              "dim": {
+                "type": "image",
+                "texture": "textures/ui/Black",
+                "alpha": 0.72,
+                "size": ["100%", "100%"]
+              }
+            },
+            {
+              "content": {
+                "type": "stack_panel",
+                "orientation": "vertical",
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "size": [260, "default"],
+                "focus_enabled": true,
+                "focus_wrap_enabled": true,
+                "controls": [
+                  {
+                    "book_icon": {
+                      "type": "image",
+                      "texture": "textures/items/book_icon",
+                      "size": [32, 32],
+                      "anchor_from": "center",
+                      "anchor_to": "center"
+                    }
+                  },
+                  {
+                    "title": {
+                      "type": "label",
+                      "text": "RPG Book",
+                      "color": [1, 1, 1],
+                      "font_size": "large",
+                      "text_alignment": "center",
+                      "size": ["100%", 24]
+                    }
+                  },
+                  {
+                    "primary_class@rpg_book_main.menu_button": {
+                      "$button_text": "Primary Class",
+                      "$button_id": "button.rpg.primary_class"
+                    }
+                  },
+                  {
+                    "subclass@rpg_book_main.menu_button": {
+                      "$button_text": "Subclass",
+                      "$button_id": "button.rpg.subclass"
+                    }
+                  },
+                  {
+                    "fx_color@rpg_book_main.menu_button": {
+                      "$button_text": "FX Color",
+                      "$button_id": "button.rpg.fx_color"
+                    }
+                  },
+                  {
+                    "xp_upgrades@rpg_book_main.menu_button": {
+                      "$button_text": "XP Upgrades",
+                      "$button_id": "button.rpg.xp_upgrades"
+                    }
+                  },
+                  {
+                    "global_perks@rpg_book_main.menu_button": {
+                      "$button_text": "Global Perks",
+                      "$button_id": "button.rpg.global_perks"
+                    }
+                  },
+                  {
+                    "rebirth@rpg_book_main.menu_button": {
+                      "$button_text": "Rebirth / Reset",
+                      "$button_id": "button.rpg.rebirth"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "menu_button": {
+    "type": "button",
+    "size": ["100%", 30],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.close",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}

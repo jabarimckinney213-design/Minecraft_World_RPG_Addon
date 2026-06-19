@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "class": "vampire",
+  "tick_rate": "1 second through classes/class_passives.mcfunction",
+  "passives": [
+    {
+      "id": "night_vision",
+      "description": "Vampires receive passive night vision."
+    },
+    {
+      "id": "sunlight_weakness",
+      "description": "Vampires receive weakness while the shared moon/day state is daytime."
+    },
+    {
+      "id": "night_speed",
+      "description": "Vampires receive speed while the shared moon/day state is nighttime."
+    },
+    {
+      "id": "plasma_dependency",
+      "description": "The plasma system applies low-plasma debuffs and high-plasma ability readiness."
+    }
+  ],
+  "function": "functions/classes/vampire/passives.mcfunction"
+}

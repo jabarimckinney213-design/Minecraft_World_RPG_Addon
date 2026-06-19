@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "tank",
+  "tick_rate": "1 second through subclasses/subclass_passives.mcfunction",
+  "passives": [
+    {
+      "id": "max_health",
+      "description": "Tanks receive health_boost pulses."
+    },
+    {
+      "id": "damage_reduction",
+      "description": "Tanks receive resistance pulses."
+    },
+    {
+      "id": "taunt_aura",
+      "description": "Optional aura slows nearby monsters once per passive pulse."
+    }
+  ],
+  "function": "functions/subclasses/tank/passives.mcfunction"
+}

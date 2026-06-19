@@ -1,0 +1,28 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "archer",
+  "activation_scoreboard": "subclass_ability_request",
+  "abilities": {
+    "1": {
+      "name": "Power Shot",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 70,
+      "projectile": "minecraft:arrow",
+      "effect": "Summons an arrow marker and damages a narrow forward area."
+    },
+    "2": {
+      "name": "Volley",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 140,
+      "projectile": "minecraft:arrow",
+      "effect": "Summons multiple arrow markers and damages nearby monsters."
+    },
+    "3": {
+      "name": "Eagle Eye",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 160,
+      "effect": "Temporary zoom-feel through slowness plus crit damage buff."
+    }
+  },
+  "function": "functions/subclasses/archer/abilities.mcfunction"
+}

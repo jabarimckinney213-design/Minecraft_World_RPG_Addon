@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "archer",
+  "tick_rate": "1 second through subclasses/subclass_passives.mcfunction",
+  "passives": [
+    {
+      "id": "bow_damage",
+      "description": "Archers receive short strength pulses as a vanilla-safe bow damage stand-in."
+    },
+    {
+      "id": "draw_speed",
+      "description": "Archers receive haste pulses as a vanilla-safe faster draw stand-in."
+    },
+    {
+      "id": "long_range_bonus",
+      "description": "When archer_long_range is 1, archers receive a stronger damage pulse."
+    }
+  ],
+  "function": "functions/subclasses/archer/passives.mcfunction"
+}

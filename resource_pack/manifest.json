@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Minecraft RPG Addon - Resource Pack",
+    "description": "Models, textures, particles, UI, and morph visuals.",
+    "uuid": "d72a1716-2e70-4a4b-86d9-395ed265aa69",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1b4677f4-e11c-4132-8c8d-5524867b523d",
+      "version": [1, 0, 0]
+    }
+  ]
+}

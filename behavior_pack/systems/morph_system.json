@@ -1,0 +1,73 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "morph",
+  "scoreboards": {
+    "morph_state": "Current morph state. 0 none, 1 bat, 2 small werewolf, 3 big werewolf, 4 ghost."
+  },
+  "support_scoreboards": {
+    "morph_request": "Pending morph request. Values match morph_state.",
+    "morph_cancel": "Set to 1 to cancel the current morph.",
+    "class_primary": "Primary class id. 1 vampire, 2 werewolf, 3 banshee, 4 human."
+  },
+  "morphs": {
+    "vampire": {
+      "state": 1,
+      "entity": "minecraft_world_rpg_addon:bat_morph",
+      "model": "resource_pack/models/entities/bat_morph.geo.json",
+      "texture": "resource_pack/textures/entities/bat_black.png",
+      "controller": "resource_pack/animation_controllers/bat_morph.controller.json"
+    },
+    "werewolf_small": {
+      "state": 2,
+      "entity": "minecraft_world_rpg_addon:small_werewolf_morph",
+      "model": "resource_pack/models/entities/small_werewolf.geo.json",
+      "textures": [
+        "resource_pack/textures/entities/small_werewolf_brown.png",
+        "resource_pack/textures/entities/small_werewolf_black.png",
+        "resource_pack/textures/entities/small_werewolf_white.png"
+      ],
+      "controller": "resource_pack/animation_controllers/small_werewolf.controller.json"
+    },
+    "werewolf_big": {
+      "state": 3,
+      "entity": "minecraft_world_rpg_addon:big_werewolf_morph",
+      "model": "resource_pack/models/entities/big_werewolf.geo.json",
+      "textures": [
+        "resource_pack/textures/entities/big_werewolf_brown.png",
+        "resource_pack/textures/entities/big_werewolf_black.png",
+        "resource_pack/textures/entities/big_werewolf_white.png"
+      ],
+      "controller": "resource_pack/animation_controllers/big_werewolf.controller.json"
+    },
+    "banshee": {
+      "state": 4,
+      "entity": "minecraft_world_rpg_addon:banshee_ghost_morph",
+      "model": "resource_pack/models/entities/banshee_ghost.geo.json",
+      "texture": "resource_pack/textures/entities/banshee_ghost.png",
+      "controller": "resource_pack/animation_controllers/banshee_ghost.controller.json"
+    },
+    "human": {
+      "state": 0,
+      "entity": null
+    }
+  },
+  "functions": {
+    "start_morph": "functions/morph/start_morph.mcfunction",
+    "stop_morph": "functions/morph/stop_morph.mcfunction",
+    "update_morph": "functions/morph/update_morph.mcfunction"
+  },
+  "visibility": {
+    "player_hide_runtime": "effect invisibility 2 1 true while morph_state is active",
+    "player_restore_runtime": "effect invisibility 0 0 true when morph_cancel is consumed and phase_state is 0"
+  },
+  "fx": {
+    "transform_start": "functions/fx/spawn_morph_start.mcfunction",
+    "transform_end": "functions/fx/spawn_morph_end.mcfunction",
+    "policy": "One burst only when a morph starts or ends successfully; no tick particles."
+  },
+  "performance": {
+    "entity_policy": "One fake model entity is created only when a morph starts. The tick runs only one teleport command matching the player's active morph_state.",
+    "death_policy": "Death-safe cancellation can set morph_cancel to 1 from future death hooks; the update function consumes that flag."
+  }
+}

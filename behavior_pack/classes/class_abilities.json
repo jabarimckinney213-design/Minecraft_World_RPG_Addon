@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "class_abilities",
+  "activation_scoreboard": "ability_request",
+  "activation_values": {
+    "1": "Class ability 1",
+    "2": "Class ability 2",
+    "3": "Class ability 3 or class movement ability",
+    "4": "Class morph toggle where available",
+    "5": "Class event utility, currently vampire feeding"
+  },
+  "rules": {
+    "cooldowns": "Every ability checks a core cooldown scoreboard before activating.",
+    "fx": "Successful abilities call lightweight fx helpers such as fx/spawn_current_color, fx/spawn_spell_burst, fx/spawn_spell_trail, and fx/spawn_impact_small.",
+    "morphs": "Morph toggles set morph_request or morph_cancel for morph_system.",
+    "xp": "Class progression and human XP bonus reference xp_system through existing XP objectives.",
+    "tick_policy": "Called only when a player has ability_request 1 or higher."
+  },
+  "functions": {
+    "handler": "functions/classes/class_abilities.mcfunction",
+    "vampire": "functions/classes/vampire/abilities.mcfunction",
+    "werewolf": "functions/classes/werewolf/abilities.mcfunction",
+    "banshee": "functions/classes/banshee/abilities.mcfunction",
+    "human": "functions/classes/human/abilities.mcfunction"
+  }
+}

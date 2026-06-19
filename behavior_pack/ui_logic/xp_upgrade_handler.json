@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "handler": "xp_upgrade",
+  "input_scoreboard": "ui_xp_upgrade_choice",
+  "values": {
+    "1": "Tier 1 upgrade",
+    "2": "Tier 2 upgrade",
+    "3": "Tier 3 unlock"
+  },
+  "actions": [
+    "Copy ui_xp_upgrade_choice into xp_req_tier.",
+    "Call functions/xp/spend_xp.mcfunction.",
+    "Record ui_xp_upgrade_success when spend succeeds.",
+    "Reset ui_xp_upgrade_choice.",
+    "Set ui_xp_dirty for UI refresh."
+  ],
+  "function": "functions/ui_logic/xp_upgrade_handler.mcfunction"
+}

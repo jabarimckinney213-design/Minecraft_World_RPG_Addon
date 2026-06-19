@@ -1,0 +1,22 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "phasing",
+  "scoreboards": {
+    "phase_state": "0 inactive, 1 active."
+  },
+  "support_scoreboards": {
+    "phase_request": "Set to 1 before calling phase/start_phase.",
+    "phase_timer": "Remaining phase duration in ticks."
+  },
+  "functions": {
+    "start_phase": "functions/phase/start_phase.mcfunction",
+    "stop_phase": "functions/phase/stop_phase.mcfunction",
+    "update_phase": "functions/phase/update_phase.mcfunction"
+  },
+  "rules": {
+    "active_effects": "Active phasing applies invisibility, resistance, and speed.",
+    "cooldown": "Banshee Phase Shift uses cd_ability2 through phase/start_phase.",
+    "block_policy": "Pass-through block behavior should be implemented by future block-specific hooks that read phase_state."
+  }
+}

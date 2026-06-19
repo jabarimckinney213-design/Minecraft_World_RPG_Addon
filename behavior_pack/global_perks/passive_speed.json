@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 6,
+    "name": "Passive Speed",
+    "flag": "perk_speed",
+    "xp_cost": "tier_1"
+  },
+  "scoreboards": [
+    "perk_speed"
+  ],
+  "effect": "Small speed pulse once per passive interval.",
+  "function": "functions/global_perks/passive_speed.mcfunction"
+}

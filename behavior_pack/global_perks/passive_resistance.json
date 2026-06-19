@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 5,
+    "name": "Passive Resistance",
+    "flag": "perk_resistance",
+    "xp_cost": "tier_1"
+  },
+  "scoreboards": [
+    "perk_resistance"
+  ],
+  "effect": "Small resistance pulse once per passive interval.",
+  "function": "functions/global_perks/passive_resistance.mcfunction"
+}

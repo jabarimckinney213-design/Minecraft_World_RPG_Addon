@@ -1,0 +1,35 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "xp",
+  "scoreboards": {
+    "xp_total": "Lifetime XP earned.",
+    "xp_spent": "Lifetime XP spent.",
+    "xp_class_primary": "XP invested into the primary class track.",
+    "xp_class_sub": "XP invested into the subclass track.",
+    "xp_global": "Available unspent global XP."
+  },
+  "support_scoreboards": {
+    "xp_award": "Pending XP amount to add before calling xp/add_xp.",
+    "xp_req_tier": "Requested tier cost for xp/spend_xp. Values: 1, 2, 3.",
+    "xp_spend_success": "Last spend result. Values: 0 failed, 1 tier 1, 2 tier 2, 3 tier 3.",
+    "xp_can_tier1": "1 when xp_global is at least 5.",
+    "xp_can_tier2": "1 when xp_global is at least 10.",
+    "xp_can_tier3": "1 when xp_global is at least 30."
+  },
+  "costs": {
+    "tier_1": 5,
+    "tier_2": 10,
+    "tier_3_unlock": 30
+  },
+  "functions": {
+    "add_xp": "functions/xp/add_xp.mcfunction",
+    "spend_xp": "functions/xp/spend_xp.mcfunction",
+    "check_xp_requirements": "functions/xp/check_xp_requirements.mcfunction"
+  },
+  "usage": {
+    "award_xp": "Set xp_award on the player, then run function xp/add_xp.",
+    "spend_xp": "Set xp_req_tier to 1, 2, or 3, then run function xp/spend_xp.",
+    "readiness": "Run function xp/check_xp_requirements or read xp_can_tier1, xp_can_tier2, and xp_can_tier3."
+  }
+}

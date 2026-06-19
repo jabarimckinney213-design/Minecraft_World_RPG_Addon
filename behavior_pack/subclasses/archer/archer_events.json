@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "archer",
+  "events": {
+    "on_selected": {
+      "tag_added": "archer",
+      "xp_class_sub": 1,
+      "archer_long_range": 0
+    },
+    "long_range_bonus": {
+      "scoreboard_flag": "archer_long_range",
+      "description": "Set to 1 by a later projectile hit or UI hook when the shot qualifies as long range."
+    }
+  }
+}

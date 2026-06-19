@@ -1,0 +1,32 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.minecraft_world_rpg_addon.big_werewolf_idle": {
+      "loop": true,
+      "animation_length": 2.0,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "1.0": [2, 0, 0],
+            "2.0": [0, 0, 0]
+          }
+        },
+        "head": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "1.0": [-3, 0, 0],
+            "2.0": [0, 0, 0]
+          }
+        },
+        "tail": {
+          "rotation": {
+            "0.0": [7, 0, 0],
+            "1.0": [3, 0, 0],
+            "2.0": [7, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

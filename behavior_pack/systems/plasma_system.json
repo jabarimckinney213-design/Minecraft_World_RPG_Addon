@@ -1,0 +1,23 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "plasma",
+  "scoreboards": {
+    "plasma": "Current vampire plasma.",
+    "plasma_max": "Maximum vampire plasma."
+  },
+  "support_scoreboards": {
+    "plasma_add": "Pending plasma amount to add before calling plasma/add_plasma.",
+    "plasma_state": "0 low, 1 normal, 2 high."
+  },
+  "rules": {
+    "drain": "Vampire plasma drains by 1 every 100 ticks.",
+    "low": "Plasma at 10 or below applies weakness and slowness.",
+    "high": "Plasma at 75 or above sets plasma_state to 2 for ability unlock checks."
+  },
+  "functions": {
+    "drain_plasma": "functions/plasma/drain_plasma.mcfunction",
+    "add_plasma": "functions/plasma/add_plasma.mcfunction",
+    "check_plasma_state": "functions/plasma/check_plasma_state.mcfunction"
+  }
+}

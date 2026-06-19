@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "handler": "subclass_selection",
+  "input_scoreboard": "ui_subclass_choice",
+  "values": {
+    "1": "Warrior",
+    "2": "Witch",
+    "3": "Tank",
+    "4": "Ninja",
+    "5": "Archer"
+  },
+  "actions": [
+    "Copy ui_subclass_choice into subclass_request.",
+    "Call functions/subclasses/subclass_selection.mcfunction.",
+    "Reset ui_subclass_choice.",
+    "Set ui_subclass_dirty for UI refresh."
+  ],
+  "function": "functions/ui_logic/subclass_selection_handler.mcfunction"
+}

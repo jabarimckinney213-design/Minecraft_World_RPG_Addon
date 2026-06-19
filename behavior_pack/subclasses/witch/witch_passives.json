@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "witch",
+  "tick_rate": "1 second through subclasses/subclass_passives.mcfunction",
+  "passives": [
+    {
+      "id": "potion_effectiveness",
+      "description": "Witches receive short regeneration pulses as a potion effectiveness stand-in."
+    },
+    {
+      "id": "mana_regen",
+      "description": "witch_mana regenerates by 1 per passive pulse, capped by witch_mana_max."
+    },
+    {
+      "id": "spell_bomb_damage",
+      "description": "Spell Bomb consumes mana and deals small area magic damage."
+    }
+  ],
+  "function": "functions/subclasses/witch/passives.mcfunction"
+}

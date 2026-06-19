@@ -1,0 +1,11 @@
+{
+  "ui_defs": [
+    "ui/book_main_screen.json",
+    "ui/class_selection_screen.json",
+    "ui/subclass_selection_screen.json",
+    "ui/fx_color_screen.json",
+    "ui/xp_upgrade_screen.json",
+    "ui/perk_selection_screen.json",
+    "ui/rebirth_screen.json"
+  ]
+}

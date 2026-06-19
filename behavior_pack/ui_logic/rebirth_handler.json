@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "handler": "rebirth",
+  "input_scoreboard": "ui_rebirth_choice",
+  "values": {
+    "1": "Reset class",
+    "2": "Reset subclass",
+    "3": "Reset perks",
+    "4": "Reset FX color",
+    "5": "Reset XP spent"
+  },
+  "actions": [
+    "Reset the requested system only.",
+    "Call the relevant core helper functions.",
+    "Set UI dirty flags.",
+    "Reset ui_rebirth_choice."
+  ],
+  "function": "functions/ui_logic/rebirth_handler.mcfunction"
+}

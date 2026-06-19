@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "subclass": {
+    "id": 2,
+    "name": "Witch",
+    "tag": "witch",
+    "xp_class_sub_value": 1
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json",
+    "fx": "behavior_pack/systems/fx_system.json"
+  },
+  "scoreboards": [
+    "cd_ability1",
+    "cd_ability2",
+    "fx_color",
+    "witch_mana",
+    "witch_mana_max"
+  ],
+  "functions": {
+    "passives": "functions/subclasses/witch/passives.mcfunction",
+    "abilities": "functions/subclasses/witch/abilities.mcfunction"
+  }
+}

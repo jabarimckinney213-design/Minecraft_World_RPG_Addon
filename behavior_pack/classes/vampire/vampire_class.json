@@ -1,0 +1,35 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "class": {
+    "id": 1,
+    "name": "Vampire",
+    "tag": "vampire",
+    "class_primary_score": 1,
+    "xp_class_primary_value": 1
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json",
+    "fx": "behavior_pack/systems/fx_system.json",
+    "morph": "behavior_pack/systems/morph_system.json",
+    "plasma": "behavior_pack/systems/plasma_system.json"
+  },
+  "scoreboards": [
+    "plasma",
+    "plasma_max",
+    "morph_state",
+    "cd_ability1",
+    "cd_ability2",
+    "cd_morph"
+  ],
+  "functions": {
+    "passives": "functions/classes/vampire/passives.mcfunction",
+    "abilities": "functions/classes/vampire/abilities.mcfunction",
+    "feed": "functions/classes/vampire/feed.mcfunction"
+  },
+  "design": {
+    "strengths": ["Night vision", "Night speed", "Plasma-powered abilities", "Bat morph"],
+    "weaknesses": ["Sunlight weakness", "Plasma dependency"]
+  }
+}

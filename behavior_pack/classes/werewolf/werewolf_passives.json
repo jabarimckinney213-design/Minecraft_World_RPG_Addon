@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "class": "werewolf",
+  "tick_rate": "1 second through classes/class_passives.mcfunction",
+  "passives": [
+    {
+      "id": "night_strength",
+      "description": "Werewolves receive strength at night."
+    },
+    {
+      "id": "day_weakness",
+      "description": "Werewolves receive slight weakness during the day."
+    },
+    {
+      "id": "enhanced_senses",
+      "description": "A very small once-per-second FX pulse appears when monsters are nearby."
+    },
+    {
+      "id": "moon_morphs",
+      "description": "The full moon system controls small and big werewolf morph requests."
+    }
+  ],
+  "function": "functions/classes/werewolf/passives.mcfunction"
+}

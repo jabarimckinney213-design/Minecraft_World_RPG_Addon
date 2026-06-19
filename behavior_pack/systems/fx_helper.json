@@ -1,0 +1,29 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "fx_helper",
+  "activation": "Called only by abilities, spells, morph transitions, weapons, and UI-triggered logic.",
+  "scoreboard_source": "fx_color",
+  "scoreboard_mapping": {
+    "1": "minecraft_world_rpg_addon:fx_color_red",
+    "2": "minecraft_world_rpg_addon:fx_color_blue",
+    "3": "minecraft_world_rpg_addon:fx_color_green",
+    "4": "minecraft_world_rpg_addon:fx_color_white",
+    "5": "minecraft_world_rpg_addon:fx_color_purple",
+    "6": "minecraft_world_rpg_addon:fx_color_yellow"
+  },
+  "functions": {
+    "color": "functions/fx/spawn_current_color.mcfunction",
+    "spell_burst": "functions/fx/spawn_spell_burst.mcfunction",
+    "spell_trail": "functions/fx/spawn_spell_trail.mcfunction",
+    "impact_small": "functions/fx/spawn_impact_small.mcfunction",
+    "impact_medium": "functions/fx/spawn_impact_medium.mcfunction",
+    "morph_start": "functions/fx/spawn_morph_start.mcfunction",
+    "morph_end": "functions/fx/spawn_morph_end.mcfunction"
+  },
+  "performance": {
+    "runs_on_tick": false,
+    "max_particles_per_helper": 11,
+    "notes": "Helpers layer one tiny generic particle with one tiny fx_color particle, then stop."
+  }
+}

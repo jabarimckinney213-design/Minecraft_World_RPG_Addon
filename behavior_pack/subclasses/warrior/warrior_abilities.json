@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "warrior",
+  "activation_scoreboard": "subclass_ability_request",
+  "abilities": {
+    "1": {
+      "name": "Power Strike",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 55,
+      "effect": "Short melee cone hit using nearby monster damage."
+    },
+    "2": {
+      "name": "Ground Slam",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 120,
+      "effect": "Small AoE shockwave."
+    },
+    "3": {
+      "name": "Battle Cry",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 140,
+      "effect": "Temporary strength buff."
+    }
+  },
+  "function": "functions/subclasses/warrior/abilities.mcfunction"
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "class": "human",
+  "tick_rate": "1 second through classes/class_passives.mcfunction",
+  "passives": [
+    {
+      "id": "no_weaknesses",
+      "description": "Humans receive no automatic weakness effects."
+    },
+    {
+      "id": "balanced_stats",
+      "description": "Humans avoid forced morph, plasma, phase, and moon dependencies."
+    },
+    {
+      "id": "xp_bonus",
+      "description": "Human XP awards of 5 or more gain +1 bonus XP through xp/add_xp."
+    }
+  ],
+  "function": "functions/classes/human/passives.mcfunction"
+}

@@ -1,0 +1,19 @@
+scoreboard players set @s perk_mermaid 0
+scoreboard players set @s perk_secondlife 0
+scoreboard players set @s cd_secondlife 0
+scoreboard players set @s perk_secondlife_trigger 0
+scoreboard players set @s perk_secondlife_used 0
+scoreboard players set @s perk_adrenalsurge 0
+scoreboard players set @s cd_adrenalsurge 0
+scoreboard players set @s perk_low_health30 0
+scoreboard players set @s perk_regen 0
+scoreboard players set @s perk_resistance 0
+scoreboard players set @s perk_speed 0
+scoreboard players set @s perk_strength 0
+scoreboard players set @s perk_luck 0
+scoreboard players set @s perk_luck_attack 0
+scoreboard players set @s perk_luck_roll 0
+scoreboard players set @s perk_luck_crit 0
+scoreboard players set @s perk_fortitude 0
+scoreboard players set @s ui_global_perks_dirty 1
+function ui_logic/update_global_perks

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "handler": "fx_color",
+  "input_scoreboard": "ui_fx_choice",
+  "values": {
+    "1": "Red",
+    "2": "Blue",
+    "3": "Green",
+    "4": "White",
+    "5": "Purple",
+    "6": "Yellow"
+  },
+  "actions": [
+    "Copy ui_fx_choice into fx_request_color.",
+    "Call functions/fx/set_fx_color.mcfunction.",
+    "Reset ui_fx_choice.",
+    "Set ui_fx_dirty for UI refresh."
+  ],
+  "function": "functions/ui_logic/fx_color_handler.mcfunction"
+}

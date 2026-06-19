@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "class": "banshee",
+  "tick_rate": "1 second through classes/class_passives.mcfunction",
+  "passives": [
+    {
+      "id": "low_health_fade",
+      "description": "Applies semi-invisibility when banshee_low_health is set by a damage or UI hook."
+    },
+    {
+      "id": "floating_movement",
+      "description": "Applies slow falling for a light floating movement feel."
+    },
+    {
+      "id": "phasing_connection",
+      "description": "Phase Shift activates phase_system through phase_request."
+    }
+  ],
+  "function": "functions/classes/banshee/passives.mcfunction"
+}

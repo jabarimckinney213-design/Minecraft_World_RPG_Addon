@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:witch_staff",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.minecraft_world_rpg_addon.witch_staff"
+      },
+      "minecraft:icon": "witch_staff",
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:damage": {
+        "value": 4
+      },
+      "minecraft:swing_duration": 0.65,
+      "minecraft:use_animation": "bow",
+      "minecraft:use_modifiers": {
+        "use_duration": 0.45,
+        "movement_modifier": 0.8
+      },
+      "minecraft:durability": {
+        "max_durability": 520,
+        "damage_chance": {
+          "min": 100,
+          "max": 100
+        }
+      },
+      "minecraft:cooldown": {
+        "category": "rpg_witch_staff",
+        "duration": 1.0
+      },
+      "minecraft:interact_button": "Cast",
+      "minecraft:rarity": "rare",
+      "minecraft:tags": {
+        "tags": [
+          "minecraft_world_rpg_addon:weapon",
+          "minecraft_world_rpg_addon:witch_weapon",
+          "minecraft_world_rpg_addon:spell_catalyst",
+          "minecraft_world_rpg_addon:uses_cd_ability2",
+          "minecraft_world_rpg_addon:uses_fx_color",
+          "minecraft_world_rpg_addon:item_attack_request_4",
+          "minecraft_world_rpg_addon:item_use_request_4"
+        ]
+      }
+    }
+  }
+}

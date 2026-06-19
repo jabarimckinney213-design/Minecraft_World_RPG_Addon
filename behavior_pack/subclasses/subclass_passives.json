@@ -1,0 +1,19 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "subclass_passives",
+  "tick_policy": {
+    "called_from": "functions/tick.mcfunction",
+    "work_rate": "Once every 20 ticks through rpg_subclass_timer.",
+    "no_loops": true,
+    "particle_policy": "No passive particles. FX particles are ability-triggered only."
+  },
+  "functions": {
+    "handler": "functions/subclasses/subclass_passives.mcfunction",
+    "warrior": "functions/subclasses/warrior/passives.mcfunction",
+    "witch": "functions/subclasses/witch/passives.mcfunction",
+    "tank": "functions/subclasses/tank/passives.mcfunction",
+    "ninja": "functions/subclasses/ninja/passives.mcfunction",
+    "archer": "functions/subclasses/archer/passives.mcfunction"
+  }
+}

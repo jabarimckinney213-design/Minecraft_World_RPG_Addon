@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:small_werewolf_morph",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entities/small_werewolf_brown",
+        "brown": "textures/entities/small_werewolf_brown",
+        "black": "textures/entities/small_werewolf_black",
+        "white": "textures/entities/small_werewolf_white"
+      },
+      "geometry": {
+        "default": "geometry.minecraft_world_rpg_addon.small_werewolf"
+      },
+      "animations": {
+        "idle": "animation.minecraft_world_rpg_addon.small_werewolf_idle",
+        "walk": "animation.minecraft_world_rpg_addon.small_werewolf_walk",
+        "controller": "controller.animation.minecraft_world_rpg_addon.small_werewolf"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

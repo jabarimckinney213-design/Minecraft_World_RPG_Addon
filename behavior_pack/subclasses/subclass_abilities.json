@@ -1,0 +1,27 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "subclass_abilities",
+  "activation_scoreboard": "subclass_ability_request",
+  "activation_values": {
+    "1": "Subclass ability 1",
+    "2": "Subclass ability 2",
+    "3": "Subclass ability 3"
+  },
+  "rules": {
+    "cooldowns": "Every ability checks cd_ability1 or cd_ability2 before activating.",
+    "fx": "Successful FX-capable abilities call lightweight fx helpers such as fx/spawn_spell_burst, fx/spawn_spell_trail, fx/spawn_impact_small, and fx/spawn_impact_medium.",
+    "projectiles": "Witch and Archer use small vanilla projectile markers plus bounded area effects.",
+    "movement": "Ninja Shadow Step uses local-coordinate teleport.",
+    "xp": "Selection and future unlocks read xp_system flags through xp/check_xp_requirements.",
+    "tick_policy": "Called only when a player has subclass_ability_request 1 or higher."
+  },
+  "functions": {
+    "handler": "functions/subclasses/subclass_abilities.mcfunction",
+    "warrior": "functions/subclasses/warrior/abilities.mcfunction",
+    "witch": "functions/subclasses/witch/abilities.mcfunction",
+    "tank": "functions/subclasses/tank/abilities.mcfunction",
+    "ninja": "functions/subclasses/ninja/abilities.mcfunction",
+    "archer": "functions/subclasses/archer/abilities.mcfunction"
+  }
+}

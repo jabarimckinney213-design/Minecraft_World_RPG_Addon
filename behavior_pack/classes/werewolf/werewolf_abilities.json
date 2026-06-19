@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "class": "werewolf",
+  "activation_scoreboard": "ability_request",
+  "abilities": {
+    "1": {
+      "name": "Claw Slash",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 50,
+      "effect": "Short-range melee damage against nearby monsters."
+    },
+    "2": {
+      "name": "Howl",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 160,
+      "effect": "Self strength and resistance buff."
+    },
+    "3": {
+      "name": "Wolf Sprint",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 120,
+      "effect": "Temporary speed burst."
+    }
+  },
+  "function": "functions/classes/werewolf/abilities.mcfunction"
+}

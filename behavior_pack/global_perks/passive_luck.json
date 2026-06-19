@@ -1,0 +1,21 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 8,
+    "name": "Passive Luck",
+    "flag": "perk_luck",
+    "xp_cost": "tier_2"
+  },
+  "scoreboards": [
+    "perk_luck",
+    "perk_luck_attack",
+    "perk_luck_roll",
+    "perk_luck_crit"
+  ],
+  "implementation": {
+    "rng": "scoreboard players random rolls 1-100 when perk_luck_attack is set by an attack or ability hook.",
+    "bonus": "Rolls of 10 or lower apply one small bonus damage pulse to the nearest monster."
+  },
+  "function": "functions/global_perks/passive_luck.mcfunction"
+}

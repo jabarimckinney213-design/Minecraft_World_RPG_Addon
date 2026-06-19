@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "ninja",
+  "activation_scoreboard": "subclass_ability_request",
+  "abilities": {
+    "1": {
+      "name": "Shadow Step",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 65,
+      "effect": "Short forward teleport."
+    },
+    "2": {
+      "name": "Smoke Bomb",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 140,
+      "effect": "Temporary invisibility and nearby monster slowness."
+    },
+    "3": {
+      "name": "Quick Slash",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 45,
+      "effect": "Rapid melee hit."
+    }
+  },
+  "function": "functions/subclasses/ninja/abilities.mcfunction"
+}

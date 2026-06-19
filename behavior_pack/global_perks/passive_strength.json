@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "perk": {
+    "id": 7,
+    "name": "Passive Strength",
+    "flag": "perk_strength",
+    "xp_cost": "tier_2"
+  },
+  "scoreboards": [
+    "perk_strength"
+  ],
+  "effect": "Small strength pulse once per passive interval.",
+  "function": "functions/global_perks/passive_strength.mcfunction"
+}

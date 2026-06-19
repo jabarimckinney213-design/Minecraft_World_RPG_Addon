@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "subclass": {
+    "id": 4,
+    "name": "Ninja",
+    "tag": "ninja",
+    "xp_class_sub_value": 1
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json",
+    "fx": "behavior_pack/systems/fx_system.json"
+  },
+  "scoreboards": [
+    "cd_ability1",
+    "cd_ability2",
+    "fx_color"
+  ],
+  "functions": {
+    "passives": "functions/subclasses/ninja/passives.mcfunction",
+    "abilities": "functions/subclasses/ninja/abilities.mcfunction"
+  }
+}

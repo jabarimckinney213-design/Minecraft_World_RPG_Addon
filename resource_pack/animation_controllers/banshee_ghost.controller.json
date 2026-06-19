@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.minecraft_world_rpg_addon.banshee_ghost": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": ["idle"],
+          "transitions": [
+            { "float": "query.is_moving" }
+          ]
+        },
+        "float": {
+          "animations": ["float"],
+          "transitions": [
+            { "idle": "!query.is_moving" }
+          ]
+        }
+      }
+    }
+  }
+}

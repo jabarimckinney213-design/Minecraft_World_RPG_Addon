@@ -1,0 +1,94 @@
+{
+  "namespace": "rpg_rebirth",
+  "rebirth_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [300, "default"],
+          "focus_enabled": true,
+          "focus_wrap_enabled": true,
+          "controls": [
+            {
+              "title": {
+                "type": "label",
+                "text": "Rebirth / Reset",
+                "color": [1, 1, 1],
+                "font_size": "large",
+                "text_alignment": "center",
+                "size": ["100%", 24]
+              }
+            },
+            {
+              "reset_class@rpg_rebirth.choice_button": {
+                "$button_text": "Reset Class",
+                "$button_id": "button.rpg.rebirth.class"
+              }
+            },
+            {
+              "reset_subclass@rpg_rebirth.choice_button": {
+                "$button_text": "Reset Subclass",
+                "$button_id": "button.rpg.rebirth.subclass"
+              }
+            },
+            {
+              "reset_perks@rpg_rebirth.choice_button": {
+                "$button_text": "Reset Perks",
+                "$button_id": "button.rpg.rebirth.perks"
+              }
+            },
+            {
+              "reset_fx@rpg_rebirth.choice_button": {
+                "$button_text": "Reset FX Color",
+                "$button_id": "button.rpg.rebirth.fx"
+              }
+            },
+            {
+              "reset_xp@rpg_rebirth.choice_button": {
+                "$button_text": "Reset XP Spent",
+                "$button_id": "button.rpg.rebirth.xp"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "choice_button": {
+    "type": "button",
+    "size": ["100%", 32],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.back",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}

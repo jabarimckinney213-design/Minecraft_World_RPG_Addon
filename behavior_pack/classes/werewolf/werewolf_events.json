@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "class": "werewolf",
+  "events": {
+    "on_selected": {
+      "tag_added": "werewolf",
+      "class_primary": 2,
+      "morph_state": 0,
+      "moon_phase_source": "behavior_pack/systems/full_moon_system.json"
+    },
+    "normal_night_morph": {
+      "morph_state": 2,
+      "entity": "minecraft_world_rpg_addon:small_werewolf_morph"
+    },
+    "full_moon_morph": {
+      "morph_state": 3,
+      "entity": "minecraft_world_rpg_addon:big_werewolf_morph"
+    }
+  }
+}

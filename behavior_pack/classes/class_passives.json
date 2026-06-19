@@ -1,0 +1,18 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "class_passives",
+  "tick_policy": {
+    "called_from": "functions/tick.mcfunction",
+    "work_rate": "Once every 20 ticks through rpg_class_timer.",
+    "no_loops": true,
+    "particle_policy": "Only werewolf enhanced senses uses one tiny FX pulse per second and only when a monster is nearby."
+  },
+  "functions": {
+    "handler": "functions/classes/class_passives.mcfunction",
+    "vampire": "functions/classes/vampire/passives.mcfunction",
+    "werewolf": "functions/classes/werewolf/passives.mcfunction",
+    "banshee": "functions/classes/banshee/passives.mcfunction",
+    "human": "functions/classes/human/passives.mcfunction"
+  }
+}

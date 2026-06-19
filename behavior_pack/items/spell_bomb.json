@@ -1,0 +1,46 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:spell_bomb",
+      "menu_category": {
+        "category": "items",
+        "group": "itemGroup.name.miscFood"
+      }
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.minecraft_world_rpg_addon.spell_bomb"
+      },
+      "minecraft:icon": "spell_bomb",
+      "minecraft:max_stack_size": 16,
+      "minecraft:projectile": {
+        "projectile_entity": "minecraft:snowball"
+      },
+      "minecraft:throwable": {
+        "do_swing_animation": true,
+        "min_draw_duration": 0.0,
+        "max_draw_duration": 0.4,
+        "launch_power_scale": 1.0,
+        "max_launch_power": 1.8,
+        "scale_power_by_draw_duration": false
+      },
+      "minecraft:cooldown": {
+        "category": "rpg_spell_bomb",
+        "duration": 4.0
+      },
+      "minecraft:interact_button": "Throw",
+      "minecraft:rarity": "uncommon",
+      "minecraft:tags": {
+        "tags": [
+          "minecraft_world_rpg_addon:weapon",
+          "minecraft_world_rpg_addon:witch_weapon",
+          "minecraft_world_rpg_addon:throwable_spell",
+          "minecraft_world_rpg_addon:uses_cd_ability1",
+          "minecraft_world_rpg_addon:uses_fx_color",
+          "minecraft_world_rpg_addon:item_use_request_5"
+        ]
+      }
+    }
+  }
+}

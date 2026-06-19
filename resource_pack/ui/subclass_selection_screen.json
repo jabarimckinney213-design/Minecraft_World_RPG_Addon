@@ -1,0 +1,94 @@
+{
+  "namespace": "rpg_subclass_selection",
+  "subclass_selection_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [280, "default"],
+          "focus_enabled": true,
+          "focus_wrap_enabled": true,
+          "controls": [
+            {
+              "title": {
+                "type": "label",
+                "text": "Subclass",
+                "color": [1, 1, 1],
+                "font_size": "large",
+                "text_alignment": "center",
+                "size": ["100%", 24]
+              }
+            },
+            {
+              "warrior@rpg_subclass_selection.choice_button": {
+                "$button_text": "Warrior",
+                "$button_id": "button.rpg.subclass.warrior"
+              }
+            },
+            {
+              "witch@rpg_subclass_selection.choice_button": {
+                "$button_text": "Witch",
+                "$button_id": "button.rpg.subclass.witch"
+              }
+            },
+            {
+              "tank@rpg_subclass_selection.choice_button": {
+                "$button_text": "Tank",
+                "$button_id": "button.rpg.subclass.tank"
+              }
+            },
+            {
+              "ninja@rpg_subclass_selection.choice_button": {
+                "$button_text": "Ninja",
+                "$button_id": "button.rpg.subclass.ninja"
+              }
+            },
+            {
+              "archer@rpg_subclass_selection.choice_button": {
+                "$button_text": "Archer",
+                "$button_id": "button.rpg.subclass.archer"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "choice_button": {
+    "type": "button",
+    "size": ["100%", 32],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.back",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}

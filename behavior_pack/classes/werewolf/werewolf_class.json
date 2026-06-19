@@ -1,0 +1,32 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "class": {
+    "id": 2,
+    "name": "Werewolf",
+    "tag": "werewolf",
+    "class_primary_score": 2,
+    "xp_class_primary_value": 1
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json",
+    "fx": "behavior_pack/systems/fx_system.json",
+    "morph": "behavior_pack/systems/morph_system.json",
+    "full_moon": "behavior_pack/systems/full_moon_system.json"
+  },
+  "scoreboards": [
+    "moon_phase",
+    "morph_state",
+    "cd_ability1",
+    "cd_ability2"
+  ],
+  "functions": {
+    "passives": "functions/classes/werewolf/passives.mcfunction",
+    "abilities": "functions/classes/werewolf/abilities.mcfunction"
+  },
+  "design": {
+    "strengths": ["Night strength", "Enhanced senses", "Moon-based morphs"],
+    "weaknesses": ["Slight daytime weakness"]
+  }
+}

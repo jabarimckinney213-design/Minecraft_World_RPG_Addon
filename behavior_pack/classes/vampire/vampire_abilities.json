@@ -1,0 +1,36 @@
+{
+  "format_version": "1.0.0",
+  "class": "vampire",
+  "activation_scoreboard": "ability_request",
+  "abilities": {
+    "1": {
+      "name": "Blood Dash",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 60,
+      "plasma_cost": 5,
+      "effect": "Short forward teleport using local coordinates."
+    },
+    "2": {
+      "name": "Life Drain",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 80,
+      "plasma_cost": 3,
+      "effect": "Small self heal and nearby monster damage."
+    },
+    "3": {
+      "name": "Bat Morph",
+      "cooldown_scoreboard": "cd_morph",
+      "cooldown_ticks": 100,
+      "morph_request": 1,
+      "effect": "Toggles the bat morph through morph_system."
+    },
+    "5": {
+      "name": "Feed",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 40,
+      "plasma_gain": 25,
+      "effect": "Adds plasma when a monster is nearby."
+    }
+  },
+  "function": "functions/classes/vampire/abilities.mcfunction"
+}

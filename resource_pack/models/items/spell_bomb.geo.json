@@ -1,0 +1,34 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.minecraft_world_rpg_addon.spell_bomb",
+        "texture_width": 16,
+        "texture_height": 16,
+        "visible_bounds_width": 1,
+        "visible_bounds_height": 1,
+        "visible_bounds_offset": [0, 0.5, 0]
+      },
+      "bones": [
+        {
+          "name": "rightitem",
+          "pivot": [0, 8, 0],
+          "binding": "q.item_slot_to_bone_name(context.item_slot)",
+          "cubes": [
+            {
+              "origin": [-3, 5, -3],
+              "size": [6, 6, 6],
+              "uv": [0, 0]
+            },
+            {
+              "origin": [-1, 11, -1],
+              "size": [2, 2, 2],
+              "uv": [0, 8]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

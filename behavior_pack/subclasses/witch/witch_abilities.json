@@ -1,0 +1,30 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "witch",
+  "activation_scoreboard": "subclass_ability_request",
+  "abilities": {
+    "1": {
+      "name": "Spell Bomb",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 70,
+      "mana_cost": 10,
+      "projectile": "minecraft:snowball",
+      "effect": "Summons a light projectile marker and damages nearby monsters."
+    },
+    "2": {
+      "name": "Hex",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 100,
+      "mana_cost": 8,
+      "effect": "Debuffs nearby monsters."
+    },
+    "3": {
+      "name": "Arcane Burst",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 130,
+      "mana_cost": 14,
+      "effect": "Small AoE magic damage."
+    }
+  },
+  "function": "functions/subclasses/witch/abilities.mcfunction"
+}

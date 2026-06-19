@@ -1,0 +1,15 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "warrior",
+  "events": {
+    "on_selected": {
+      "tag_added": "warrior",
+      "xp_class_sub": 1,
+      "warrior_low_health": 0
+    },
+    "low_health": {
+      "scoreboard_flag": "warrior_low_health",
+      "description": "Set to 1 by a later damage or UI hook when the player is below 50 percent HP."
+    }
+  }
+}

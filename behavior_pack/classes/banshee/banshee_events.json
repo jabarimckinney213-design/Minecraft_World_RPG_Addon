@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "class": "banshee",
+  "events": {
+    "on_selected": {
+      "tag_added": "banshee",
+      "class_primary": 3,
+      "phase_state": 0,
+      "morph_state": 0
+    },
+    "low_health": {
+      "scoreboard_flag": "banshee_low_health",
+      "description": "Set to 1 by a future damage hook when low-health detection is available."
+    },
+    "ghost_morph": {
+      "morph_state": 4,
+      "system": "behavior_pack/systems/morph_system.json"
+    }
+  }
+}

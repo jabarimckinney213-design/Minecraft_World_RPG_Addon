@@ -1,0 +1,29 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "class": {
+    "id": 4,
+    "name": "Human",
+    "tag": "human",
+    "class_primary_score": 4,
+    "xp_class_primary_value": 1
+  },
+  "core_systems": {
+    "xp": "behavior_pack/systems/xp_system.json",
+    "cooldowns": "behavior_pack/systems/cooldown_system.json",
+    "fx": "behavior_pack/systems/fx_system.json"
+  },
+  "scoreboards": [
+    "xp_total",
+    "cd_ability1"
+  ],
+  "functions": {
+    "passives": "functions/classes/human/passives.mcfunction",
+    "abilities": "functions/classes/human/abilities.mcfunction",
+    "xp_bonus": "functions/classes/human/apply_xp_bonus.mcfunction"
+  },
+  "design": {
+    "strengths": ["No class weakness", "Slight XP bonus", "Balanced stats", "Strong subclass synergy"],
+    "weaknesses": ["No morph", "No innate monster-form power"]
+  }
+}

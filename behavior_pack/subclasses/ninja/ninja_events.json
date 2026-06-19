@@ -1,0 +1,14 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "ninja",
+  "events": {
+    "on_selected": {
+      "tag_added": "ninja",
+      "xp_class_sub": 1
+    },
+    "movement_abilities": {
+      "function": "functions/subclasses/ninja/abilities.mcfunction",
+      "description": "Movement abilities use local-coordinate teleport commands and respect cooldowns."
+    }
+  }
+}

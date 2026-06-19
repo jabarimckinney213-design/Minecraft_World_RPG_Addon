@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "ninja",
+  "tick_rate": "1 second through subclasses/subclass_passives.mcfunction",
+  "passives": [
+    {
+      "id": "movement_speed",
+      "description": "Ninjas receive speed pulses."
+    },
+    {
+      "id": "jump_height",
+      "description": "Ninjas receive jump_boost pulses."
+    },
+    {
+      "id": "crit_chance",
+      "description": "Quick Slash and Smoke Bomb use short combat buffs as vanilla-safe crit stand-ins."
+    }
+  ],
+  "function": "functions/subclasses/ninja/passives.mcfunction"
+}

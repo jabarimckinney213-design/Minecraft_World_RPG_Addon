@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "global_perk_selection",
+  "activation_scoreboard": "perk_request",
+  "values": {
+    "1": "Second Life",
+    "2": "Adrenal Surge",
+    "3": "Mermaid",
+    "4": "Passive Regeneration",
+    "5": "Passive Resistance",
+    "6": "Passive Speed",
+    "7": "Passive Strength",
+    "8": "Passive Luck",
+    "9": "Passive Fortitude"
+  },
+  "unlock_rules": {
+    "xp": "Set xp_req_tier and call xp/spend_xp from xp_system.json.",
+    "flag": "Set the requested perk scoreboard flag to 1 only after XP spend succeeds.",
+    "ui": "Set ui_global_perks_dirty and call functions/ui_logic/update_global_perks.mcfunction.",
+    "cooldowns": "Second Life and Adrenal Surge use cd_secondlife and cd_adrenalsurge."
+  },
+  "function": "functions/global_perks/perk_selection.mcfunction"
+}

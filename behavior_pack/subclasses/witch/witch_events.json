@@ -1,0 +1,16 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "witch",
+  "events": {
+    "on_selected": {
+      "tag_added": "witch",
+      "xp_class_sub": 1,
+      "witch_mana": 50,
+      "witch_mana_max": 100
+    },
+    "spell_projectiles": {
+      "system": "behavior_pack/subclasses/subclass_abilities.json",
+      "description": "Spell Bomb uses a vanilla snowball marker plus immediate area effects to avoid projectile tick logic."
+    }
+  }
+}

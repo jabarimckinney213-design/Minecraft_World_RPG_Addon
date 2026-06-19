@@ -1,0 +1,24 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "global_perk_passives",
+  "tick_policy": {
+    "called_from": "functions/tick.mcfunction",
+    "per_tick_work": "Two cooldown decrements plus trigger-gated Second Life, Adrenal Surge, and Luck checks.",
+    "passive_work_rate": "Once every 20 ticks through rpg_perk_timer.",
+    "no_loops": true,
+    "entity_policy": "No passive entities or persistent particles are spawned."
+  },
+  "functions": {
+    "handler": "functions/global_perks/perk_passives.mcfunction",
+    "second_life": "functions/global_perks/second_life.mcfunction",
+    "adrenal_surge": "functions/global_perks/adrenal_surge.mcfunction",
+    "mermaid": "functions/global_perks/mermaid.mcfunction",
+    "passive_regen": "functions/global_perks/passive_regen.mcfunction",
+    "passive_resistance": "functions/global_perks/passive_resistance.mcfunction",
+    "passive_speed": "functions/global_perks/passive_speed.mcfunction",
+    "passive_strength": "functions/global_perks/passive_strength.mcfunction",
+    "passive_luck": "functions/global_perks/passive_luck.mcfunction",
+    "passive_fortitude": "functions/global_perks/passive_fortitude.mcfunction"
+  }
+}

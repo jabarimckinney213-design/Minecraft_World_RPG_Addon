@@ -1,0 +1,16 @@
+{
+  "format_version": "1.0.0",
+  "class": "human",
+  "events": {
+    "on_selected": {
+      "tag_added": "human",
+      "class_primary": 4,
+      "morph_state": 0,
+      "phase_state": 0
+    },
+    "xp_award": {
+      "function": "functions/classes/human/apply_xp_bonus.mcfunction",
+      "rule": "If xp_award is 5 or more, add 1 extra XP before xp/add_xp resolves the award."
+    }
+  }
+}

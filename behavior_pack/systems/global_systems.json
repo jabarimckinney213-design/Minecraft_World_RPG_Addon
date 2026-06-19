@@ -1,0 +1,45 @@
+{
+  "format_version": "1.0.0",
+  "namespace": "minecraft_world_rpg_addon",
+  "system": "global_perks",
+  "scoreboards": {
+    "perk_secondlife": "1 when Second Life is unlocked.",
+    "perk_adrenalsurge": "1 when Adrenal Surge is unlocked.",
+    "perk_mermaid": "1 when Mermaid is unlocked.",
+    "perk_regen": "1 when Passive Regeneration is unlocked.",
+    "perk_resistance": "1 when Passive Resistance is unlocked.",
+    "perk_speed": "1 when Passive Speed is unlocked.",
+    "perk_strength": "1 when Passive Strength is unlocked.",
+    "perk_luck": "1 when Passive Luck is unlocked.",
+    "perk_fortitude": "1 when Passive Fortitude is unlocked."
+  },
+  "support_scoreboards": {
+    "perk_request": "Pending unlock request. 1 second life, 2 adrenal surge, 3 mermaid, 4 regen, 5 resistance, 6 speed, 7 strength, 8 luck, 9 fortitude.",
+    "perk_unlock_success": "1 when the last unlock request succeeded.",
+    "cd_secondlife": "Second Life cooldown.",
+    "cd_adrenalsurge": "Adrenal Surge cooldown.",
+    "perk_secondlife_trigger": "Set by lethal-damage hooks to consume Second Life.",
+    "perk_secondlife_used": "1 after a lethal-damage hook consumes Second Life.",
+    "perk_low_health30": "Set by low-health hooks to trigger Adrenal Surge.",
+    "perk_luck_attack": "Set by attack hooks to roll Passive Luck.",
+    "perk_luck_roll": "Current Passive Luck RNG result.",
+    "perk_luck_crit": "1 when the current Passive Luck roll succeeds.",
+    "perk_timer": "Shared global perk passive throttle.",
+    "ui_global_perks_dirty": "UI update flag."
+  },
+  "xp_costs": {
+    "second_life": "tier_3_unlock",
+    "adrenal_surge": "tier_2",
+    "mermaid": "tier_2",
+    "passive_regen": "tier_1",
+    "passive_resistance": "tier_1",
+    "passive_speed": "tier_1",
+    "passive_strength": "tier_2",
+    "passive_luck": "tier_2",
+    "passive_fortitude": "tier_1"
+  },
+  "functions": {
+    "unlock_perk": "functions/global_perks/perk_selection.mcfunction",
+    "apply_perk_effects": "functions/global_perks/perk_passives.mcfunction"
+  }
+}

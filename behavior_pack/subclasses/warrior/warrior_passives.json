@@ -1,0 +1,20 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "warrior",
+  "tick_rate": "1 second through subclasses/subclass_passives.mcfunction",
+  "passives": [
+    {
+      "id": "melee_damage",
+      "description": "Warriors receive short strength pulses as their melee damage passive."
+    },
+    {
+      "id": "knockback_resistance",
+      "description": "Warriors receive short resistance pulses as a vanilla-safe knockback resistance stand-in."
+    },
+    {
+      "id": "low_health_damage",
+      "description": "When warrior_low_health is 1, warriors receive a stronger strength pulse."
+    }
+  ],
+  "function": "functions/subclasses/warrior/passives.mcfunction"
+}

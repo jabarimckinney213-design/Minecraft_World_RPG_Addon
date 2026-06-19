@@ -1,0 +1,26 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:banshee_ghost_morph",
+      "materials": {
+        "default": "entity_alphablend"
+      },
+      "textures": {
+        "default": "textures/entities/banshee_ghost"
+      },
+      "geometry": {
+        "default": "geometry.minecraft_world_rpg_addon.banshee_ghost"
+      },
+      "animations": {
+        "idle": "animation.minecraft_world_rpg_addon.banshee_idle",
+        "float": "animation.minecraft_world_rpg_addon.banshee_float",
+        "controller": "controller.animation.minecraft_world_rpg_addon.banshee_ghost"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

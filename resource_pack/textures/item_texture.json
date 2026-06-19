@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "Minecraft World RPG Addon",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "warrior_greatsword": {
+      "textures": "textures/items/warrior_greatsword"
+    },
+    "ninja_blade": {
+      "textures": "textures/items/ninja_blade"
+    },
+    "ranger_bow": {
+      "textures": "textures/items/ranger_bow"
+    },
+    "witch_staff": {
+      "textures": "textures/items/witch_staff"
+    },
+    "spell_bomb": {
+      "textures": "textures/items/spell_bomb"
+    },
+    "book_icon": {
+      "textures": "textures/items/book_icon"
+    }
+  }
+}

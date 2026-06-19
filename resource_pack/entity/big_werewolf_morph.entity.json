@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft_world_rpg_addon:big_werewolf_morph",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entities/big_werewolf_brown",
+        "brown": "textures/entities/big_werewolf_brown",
+        "black": "textures/entities/big_werewolf_black",
+        "white": "textures/entities/big_werewolf_white"
+      },
+      "geometry": {
+        "default": "geometry.minecraft_world_rpg_addon.big_werewolf"
+      },
+      "animations": {
+        "idle": "animation.minecraft_world_rpg_addon.big_werewolf_idle",
+        "walk": "animation.minecraft_world_rpg_addon.big_werewolf_walk",
+        "controller": "controller.animation.minecraft_world_rpg_addon.big_werewolf"
+      },
+      "scripts": {
+        "animate": ["controller"]
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

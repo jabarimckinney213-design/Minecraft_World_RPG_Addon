@@ -1,0 +1,26 @@
+{
+  "format_version": "1.0.0",
+  "subclass": "tank",
+  "activation_scoreboard": "subclass_ability_request",
+  "abilities": {
+    "1": {
+      "name": "Shield Wall",
+      "cooldown_scoreboard": "cd_ability1",
+      "cooldown_ticks": 180,
+      "effect": "Temporary high resistance and absorption."
+    },
+    "2": {
+      "name": "Body Slam",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 100,
+      "effect": "Short-range stun and damage."
+    },
+    "3": {
+      "name": "Iron Skin",
+      "cooldown_scoreboard": "cd_ability2",
+      "cooldown_ticks": 140,
+      "effect": "Temporary resistance."
+    }
+  },
+  "function": "functions/subclasses/tank/abilities.mcfunction"
+}

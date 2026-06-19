@@ -1,0 +1,118 @@
+{
+  "namespace": "rpg_perk_selection",
+  "perk_selection_screen": {
+    "type": "screen",
+    "render_game_behind": true,
+    "absorbs_input": true,
+    "is_modal": true,
+    "controls": [
+      {
+        "content": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": [320, "default"],
+          "focus_enabled": true,
+          "focus_wrap_enabled": true,
+          "controls": [
+            {
+              "title": {
+                "type": "label",
+                "text": "Global Perks",
+                "color": [1, 1, 1],
+                "font_size": "large",
+                "text_alignment": "center",
+                "size": ["100%", 24]
+              }
+            },
+            {
+              "second_life@rpg_perk_selection.choice_button": {
+                "$button_text": "Second Life",
+                "$button_id": "button.rpg.perk.second_life"
+              }
+            },
+            {
+              "adrenal@rpg_perk_selection.choice_button": {
+                "$button_text": "Adrenal Surge",
+                "$button_id": "button.rpg.perk.adrenal"
+              }
+            },
+            {
+              "mermaid@rpg_perk_selection.choice_button": {
+                "$button_text": "Mermaid",
+                "$button_id": "button.rpg.perk.mermaid"
+              }
+            },
+            {
+              "regen@rpg_perk_selection.choice_button": {
+                "$button_text": "Passive Regen",
+                "$button_id": "button.rpg.perk.regen"
+              }
+            },
+            {
+              "resistance@rpg_perk_selection.choice_button": {
+                "$button_text": "Passive Resistance",
+                "$button_id": "button.rpg.perk.resistance"
+              }
+            },
+            {
+              "speed@rpg_perk_selection.choice_button": {
+                "$button_text": "Passive Speed",
+                "$button_id": "button.rpg.perk.speed"
+              }
+            },
+            {
+              "strength@rpg_perk_selection.choice_button": {
+                "$button_text": "Passive Strength",
+                "$button_id": "button.rpg.perk.strength"
+              }
+            },
+            {
+              "luck@rpg_perk_selection.choice_button": {
+                "$button_text": "Passive Luck",
+                "$button_id": "button.rpg.perk.luck"
+              }
+            },
+            {
+              "fortitude@rpg_perk_selection.choice_button": {
+                "$button_text": "Passive Fortitude",
+                "$button_id": "button.rpg.perk.fortitude"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "choice_button": {
+    "type": "button",
+    "size": ["100%", 28],
+    "focus_enabled": true,
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_cancel",
+        "to_button_id": "button.rpg.back",
+        "mapping_type": "pressed"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$button_text",
+          "color": [1, 1, 1],
+          "text_alignment": "center",
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "size": ["100%", "100%"]
+        }
+      }
+    ]
+  }
+}
